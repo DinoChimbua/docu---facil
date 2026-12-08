@@ -2,7 +2,7 @@
   "name": "Docu Facil",
   "short_name": "Docu Facil",
   "description": "Crie, guarde e edite documentos profissionais.",
-  "start_url": "./docu_facil_v51.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#102b55",
