@@ -2,13 +2,21 @@
   "name": "Docu Facil",
   "short_name": "Docu Facil",
   "description": "Crie, guarde e edite documentos profissionais.",
-  "start_url": "./docu_facil_v50.html",
+  "start_url": "./docu_facil_v51.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#102b55",
   "theme_color": "#102b55",
   "icons": [
-    {"src":"./icon-192.png","sizes":"192x192","type":"image/png"},
-    {"src":"./icon-512.png","sizes":"512x512","type":"image/png"}
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ]
 }
